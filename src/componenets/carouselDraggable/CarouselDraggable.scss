@@ -1,0 +1,19 @@
+.carousel-animation {
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  overflow: hidden;
+  gap: 3rem;
+  .contenedor-animation {
+    flex-shrink: 0;
+    max-width: 100%;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+}
+
